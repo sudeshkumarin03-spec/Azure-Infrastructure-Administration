@@ -2,7 +2,6 @@
 
 A reference implementation outline for collecting Azure infrastructure signals, detecting issues, and routing actionable alerts to responders.
 
-> **Portfolio note:** This is a conceptual example. It does not represent a live Azure deployment. Adapt the signals, thresholds, retention, and routing to your service objectives and environment.
 
 ## Architecture
 
