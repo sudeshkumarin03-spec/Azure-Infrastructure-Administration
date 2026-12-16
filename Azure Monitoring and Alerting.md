@@ -6,8 +6,6 @@ A reference implementation outline for collecting Azure infrastructure signals, 
 
 ## Architecture
 
-![Azure monitoring and alerting architecture](images/azure-monitoring-architecture.svg)
-
 ### Signal flow
 
 ```mermaid
