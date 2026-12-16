@@ -1,7 +1,5 @@
 # Network Troubleshooting Case Study: VM-to-VM Timeout
 
-> **Illustrative scenario:** The names and symptoms below are fictional. Replace them with sanitized details from your own incident before using this as a portfolio case study.
-
 ## Summary
 
 An application VM in a workload subnet could no longer connect to a database VM on TCP port 1433 after a network security rule change. The VMs were running and application DNS resolution returned the expected private address, but the TCP connection timed out.
