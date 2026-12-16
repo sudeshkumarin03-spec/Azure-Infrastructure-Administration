@@ -55,7 +55,7 @@ Adjust the time window to match collection frequency and operational needs. Vali
 
 ## Alert response lifecycle
 
-![Azure alert response lifecycle](images/azure-alert-lifecycle.svg)
+![Azure alert response lifecycle](azure-alert-lifecycle.svg)
 
 1. **Collect:** Gather platform metrics, guest telemetry, and relevant Activity Log events.
 2. **Evaluate:** Apply alert rules with clear scope, severity, and evaluation windows.
