@@ -75,6 +75,6 @@ Adjust the time window to match collection frequency and operational needs. Vali
 
 ## Repository assets
 
-- [Architecture image](images/azure-monitoring-architecture.svg)
-- [Alert lifecycle image](images/azure-alert-lifecycle.svg)
+- [Architecture image](azure-monitoring-architecture.svg)
+- [Alert lifecycle image](azure-alert-lifecycle.svg)
 
