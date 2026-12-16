@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Azure alert response lifecycle</title><desc id="desc">A signal is collected, an alert rule evaluates it, an action group notifies the owner, and the responder investigates and closes the incident.</desc>
+  <defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#55718d"/></marker><style>.bg{fill:#f5f8fc}.box{fill:#fff;stroke:#cbd8e6;stroke-width:2}.hot{fill:#fff5e8;stroke:#e3a33c;stroke-width:2}.blue{fill:#eaf4ff;stroke:#4b9be5;stroke-width:2}.green{fill:#eef8f5;stroke:#39a98a;stroke-width:2}.t{font:700 19px 'Segoe UI',Arial,sans-serif;fill:#18324d}.s{font:14px 'Segoe UI',Arial,sans-serif;fill:#486178}.l{stroke:#55718d;stroke-width:3;fill:none;marker-end:url(#a)}</style></defs>
+  <rect class="bg" width="1200" height="360" rx="24"/>
+  <text class="t" x="45" y="55" font-size="27">Alert response lifecycle</text>
+  <rect class="blue" x="45" y="125" width="220" height="125" rx="16"/><text class="t" x="75" y="170">1. Collect</text><text class="s" x="75" y="202">Metrics, logs, activity</text><text class="s" x="75" y="225">and resource health</text>
+  <rect class="green" x="335" y="125" width="220" height="125" rx="16"/><text class="t" x="365" y="170">2. Evaluate</text><text class="s" x="365" y="202">Alert rule checks signal,</text><text class="s" x="365" y="225">scope, and severity</text>
+  <rect class="hot" x="625" y="125" width="220" height="125" rx="16"/><text class="t" x="655" y="170">3. Notify</text><text class="s" x="655" y="202">Action Group routes the</text><text class="s" x="655" y="225">alert to responders</text>
+  <rect class="blue" x="915" y="125" width="240" height="125" rx="16"/><text class="t" x="945" y="170">4. Investigate</text><text class="s" x="945" y="202">Use Azure Monitor and</text><text class="s" x="945" y="225">Log Analytics; resolve</text>
+  <path class="l" d="M265 187H325"/><path class="l" d="M555 187H615"/><path class="l" d="M845 187H905"/>
+  <text class="s" x="45" y="310">Operational loop: tune noisy rules, document the cause, and verify recovery before closing.</text>
+</svg>
